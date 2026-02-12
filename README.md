@@ -36,5 +36,3 @@
 <img width="1140" height="2526" alt="db-entity-diagram" src="https://github.com/user-attachments/assets/28a78e94-2b3e-47fd-9e7e-9b4a4fd522ed" />
 <br/>
 <br/>
-
-Checkout the demo on [LinkedIn](https://www.linkedin.com/posts/aurelien-ebeng_one-of-the-projects-i-worked-on-was-the-bug-activity-7414704595983110144-hgcD?utm_source=share&utm_medium=member_desktop&rcm=ACoAADozW_MBcloz7HwSCOFgmv6v6Oq8u5oY1Xk)
